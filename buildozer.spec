@@ -1,7 +1,7 @@
 [app]
-title = Analisis Matriks
-package.name = analisismatriks
-package.domain = org.kampus
+title = Analisis Matriks Alif
+package.name = analisismatriksalif
+package.domain = org.matriksalif
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 1.0
